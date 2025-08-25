@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katak Loncat</title>
+<script type="text/javascript" charsebodytf-8">
+      alert ("Hai caca")
+      alert ("ni kodok nyaa")
+        alert ("maapin yaaa")
+        alert ("kecebong nya lagi kosong ada nya kodok")
+        alert ("tangkep kodok nya yaa")
+    </script>
+<style>
+  body {
+    margin: 0;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    background: #e0f7fa;
+    font-size: 4rem;
+  }
+  .frog {
+    position: relative;
+    cursor: pointer;
+    user-select: none;
+  }
+  @keyframes jump {
+    0%   { transform: translateY(0); }
+    40%  { transform: translateY(-100px); }
+    100% { transform: translateY(0); }
+  }
+  .jumping {
+    animation: jump 0.6s ease;
+  }
+</style>
+</head>
+<body>
+  <div class="frog" id="frog">🐸</div>
+
+<script>
+  const frog = document.getElementById('frog');
+  function jump() {
+    frog.classList.remove('jumping');
+    void frog.offsetWidth; // reset animasi
+    frog.classList.add('jumping');
+  }
+  frog.addEventListener('click', jump);
+  frog.addEventListener('touchstart', jump);
+</script>
+</body>
+</html>
